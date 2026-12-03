@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="College student webpage with student details, academic information and an accessible registration form.">
+    <title>College Student Portal</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+        header, footer {
+            background-color: #17365d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #e2eaf5;
+            padding: 12px;
+        }
+        nav a {
+            margin: 10px;
+            color: #17365d;
+            font-weight: bold;
+        }
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        section, article, aside {
+            background-color: white;
+            padding: 16px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        input, select, textarea, button {
+            font: inherit;
+            padding: 10px;
+            margin-top: 5px;
+            max-width: 100%;
+        }
+        input, select, textarea {
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #17365d;
+            color: white;
+            border: 2px solid #17365d;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        a:focus-visible, button:focus-visible,
+        input:focus-visible, select:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #d97706;
+            outline-offset: 3px;
+        }
+        a:focus-visible {
+            background-color: #fff3cd;
+        }
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: white;
+            color: black;
+            padding: 10px;
+        }
+        .skip-link:focus {
+            left: 10px;
+            z-index: 10;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Learn, Grow and Achieve</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#academics">Academics</a>
+        <a href="#student-form">Registration</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main id="main-content">
+        <section id="home" aria-labelledby="home-heading">
+            <h2 id="home-heading">Welcome Students</h2>
+            <figure>
+                <img src="college.jpg"
+                     alt="Students studying together in a college classroom"
+                     width="600" height="300">
+                <figcaption>
+                    Our college encourages learning and teamwork.
+                </figcaption>
+            </figure>
+            <p> Welcome to the college student portal. Find academic information and register your details below. </p>
+        </section>
+        <section id="academics" aria-labelledby="academic-heading">
+            <h2 id="academic-heading">Academic Information</h2>
+            <article>
+                <h3>B.Tech Computer Science</h3>
+                <p> Students learn programming, web development, databases and problem-solving skills. </p>
+            </article>
+            <article>
+                <h3>Important Activities</h3>
+                <ul>
+                    <li>Technical workshops</li>
+                    <li>Sports and cultural events</li>
+                    <li>Projects and hackathons</li>
+                </ul>
+            </article>
+        </section>
+        <aside aria-labelledby="notice-heading">
+            <h2 id="notice-heading">Student Notice</h2>
+            <p>Please check your college portal for updated
+               schedules and announcements.</p>
+        </aside>
+        <section id="student-form"aria-labelledby="form-heading">
+            <h2 id="form-heading">Student Registration Form</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="student-name">Full Name</label>
+                    <input type="text" id="student-name" name="student_name" autocomplete="name" required>
+                    <label for="student-email">Email Address</label>
+                    <input type="email" id="student-email" name="email"autocomplete="email" aria-describedby="email-help" required>
+                    <p id="email-help">Enter a valid email address. </p>
+                    <label for="student-password">Create Password</label>
+                    <input type="password" id="student-password" name="password" autocomplete="new-password" minlength="8" required>
+                    <fieldset>
+                        <legend>Gender (optional)</legend>
+                        <input type="radio" id="gender-female"name="gender" value="female">
+                        <label for="gender-female">Female</label>
+                        <input type="radio" id="gender-male"name="gender" value="male">
+                        <label for="gender-male">Male</label>
+                        <input type="radio" id="gender-other" name="gender" value="other">
+                        <label for="gender-other">Other</label>
+                    </fieldset>
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">Choose a course</option>
+                        <option value="btech-cse">B.Tech CSE</option>
+                        <option value="btech-ai">B.Tech AI/ML</option>
+                        <option value="bca">BCA</option>
+                    </select>
+                    <label for="about">Tell us about yourself</label>
+                    <textarea id="about" name="about"rows="4"placeholder="Enter a short introduction"></textarea>
+                    <input type="checkbox" id="agreement" name="agreement" required>
+                    <label for="agreement">I confirm that the information is correct.</label>
+                    <button type="submit">Register</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+        </section>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Information</h2>
+            <address>
+                Email:<a href="mailto:college@example.com">college@example.com</a>
+            </address>
+        </section>
+    </main>
+    <footer> <p> 2026 College Student Portal</p> </footer>
+</body>
+</html>

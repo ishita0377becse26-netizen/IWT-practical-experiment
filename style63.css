@@ -1,0 +1,52 @@
+/* Element Selector */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+/* Class Selector */
+.profile {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 2px solid blue;
+}
+/* ID Selector */
+#heading {
+    color: darkblue;
+    text-align: center;
+}
+/* Element Selector */
+h2 {
+    color: purple;
+}
+/* Class Selector */
+.highlight {
+    color: red;
+    font-weight: bold;
+}
+/* Attribute Selector */
+input[type="text"] {
+    border: 2px solid green;
+    padding: 8px;
+}
+/* Combined Selector */
+.profile p {
+    font-size: 16px;
+}
+/* Specificity Demonstration */
+p.highlight {
+    color: darkgreen;
+}
+/* Inheritance */
+.profile {
+    font-size: 18px;
+}
+/* Button Styling */
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}

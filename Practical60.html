@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Online Registration Form</title>
+</head>
+<body>
+    <center>
+        <h1>Chitkara COLLEGE OF ENGINEERING AND TECHNOLOGY</h1>
+        <h2>ONLINE STUDENT REGISTRATION FORM</h2>
+        <h3>Academic Session 2026-2027</h3>
+        <p><b>Admission | Education | Excellence | Success</b></p>
+        <hr>
+        <h2>STUDENT ADMISSION APPLICATION</h2>
+        <p>Please fill in all the required details carefully.</p>
+        <p>Fields marked with * are mandatory.</p>
+    </center>
+    <form action="#" method="post">
+        <fieldset>
+            <legend><h3>1. Personal Information</h3></legend>
+            <center><label>Full Name: *</label><br>
+            <input type="text" name="fullname" placeholder="Enter your full name" required size="50">
+            <br><br>
+            <label>Father's Name: *</label><br>
+            <input type="text" name="fathername" required size="50">
+            <br><br>
+            <label>Mother's Name: *</label><br>
+            <input type="text" name="mothername" required size="50">
+            <br><br>
+            <label>Date of Birth: *</label><br>
+            <input type="date" name="dob" required>
+            <br><br>
+            <label>Gender: *</label><br>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+            <label>Nationality:</label><br>
+            <input type="text" name="nationality" value="Indian">
+            <br><br>
+            <label>Category:</label><br>
+            <select name="category">
+                <option>Select Category</option>
+                <option>General</option>
+                <option>OBC</option>
+                <option>SC</option>
+                <option>ST</option>
+                <option>Other</option>
+            </select></center>
+            <br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><h3>2. Contact Information</h3></legend>
+            <center><label>Mobile Number: *</label><br>
+            <input type="tel" name="mobile" placeholder="Enter 10-digit mobile number"
+            pattern="[0-9]{10}" required>
+            <br><br>
+            <label>Email Address: *</label><br>
+            <input type="email" name="email" placeholder="example@gmail.com"
+            size="40" required>
+            <br><br>
+            <label>Permanent Address: *</label><br>
+            <textarea name="permanentaddress" rows="4" cols="55"
+            placeholder="Enter your complete permanent address" required></textarea>
+            <br><br>
+            <label>State:</label><br>
+            <select name="state">
+                <option>Select State</option>
+                <option>Punjab</option>
+                <option>Haryana</option>
+                <option>Himachal Pradesh</option>
+                <option>Delhi</option>
+                <option>Uttar Pradesh</option>
+                <option>Rajasthan</option>
+                <option>Other</option>
+            </select></center>
+            <br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><h3>3. Academic Qualification</h3></legend>
+            <center><label>10th Board:</label><br>
+            <select name="tenthboard">
+                <option>Select Board</option>
+                <option>CBSE</option>
+                <option>ICSE</option>
+                <option>PSEB</option>
+                <option>Other</option>
+            </select>
+            <br><br>
+            <label>10th School Name:</label><br>
+            <input type="text" name="tenthschool" size="50">
+            <br><br>
+            <label>10th Percentage:</label><br>
+            <input type="number" name="tenthpercentage" min="0" max="100">
+            <br><br>
+            <label>12th Board:</label><br>
+            <select name="twelfthboard">
+                <option>Select Board</option>
+                <option>CBSE</option>
+                <option>ICSE</option>
+                <option>PSEB</option>
+                <option>Other</option>
+            </select>
+            <br><br>
+            <label>12th School Name:</label><br>
+            <input type="text" name="twelfthschool" size="50">
+            <br><br>
+            <label>12th Stream:</label><br>
+            <input type="radio" name="stream" value="Science"> Science
+            <input type="radio" name="stream" value="Commerce"> Commerce
+            <input type="radio" name="stream" value="Arts"> Arts
+            <br><br>
+            <label>12th Percentage:</label><br>
+            <input type="number" name="twelfthpercentage" min="0" max="100">
+            <br><br>
+            <label>Year of Passing:</label><br>
+            <input type="number" name="passingyear" min="2000" max="2030"></center>
+            <br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><h3>4. Course and Admission Details</h3></legend>
+            <center><label>Select Course: *</label><br>
+            <select name="course" required>
+                <option value="">Choose Your Course</option>
+                <option>B.Tech Computer Science Engineering</option>
+                <option>B.Tech Artificial Intelligence</option>
+                <option>B.Tech Mechanical Engineering</option>
+                <option>B.Tech Civil Engineering</option>
+                <option>B.Tech Electrical Engineering</option>
+                <option>BBA</option>
+                <option>BCA</option>
+                <option>B.Com</option>
+            </select>
+            <br><br>
+            <label>Preferred Specialisation:</label><br>
+            <select name="specialisation">
+                <option>Select Specialisation</option>
+                <option>Artificial Intelligence</option>
+                <option>Machine Learning</option>
+                <option>Data Science</option>
+                <option>Cyber Security</option>
+                <option>Cloud Computing</option>
+                <option>Web Development</option>
+                <option>Not Decided</option>
+            </select>
+            <br><br>
+            <label>Preferred Learning Mode:</label><br>
+            <input type="radio" name="mode" value="Regular"> Regular
+            <input type="radio" name="mode" value="Distance"> Distance
+            <br><br>
+            <label>Admission Type:</label><br>
+            <input type="radio" name="admission" value="Regular"> Regular
+            <input type="radio" name="admission" value="Lateral Entry"> Lateral Entry
+            <br><br></center>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><h3>6. Hostel and Transportation Details</h3></legend>
+            <center><label>Do you require hostel accommodation?</label><br>
+            <input type="radio" name="hostel" value="Yes"> Yes
+            <input type="radio" name="hostel" value="No"> No
+            <br><br>
+            <label>Hostel Room Preference:</label><br>
+            <select name="room">
+                <option>Select Room Type</option>
+                <option>Single Sharing</option>
+                <option>Double Sharing</option>
+                <option>Triple Sharing</option>
+                <option>Four Sharing</option>
+            </select>
+            <br><br>
+            <label>Transportation Required:</label><br>
+            <input type="radio" name="transport" value="Yes"> Yes
+            <input type="radio" name="transport" value="No"> No
+            <br><br>
+            <label>Preferred Transportation:</label><br>
+            <select name="transporttype">
+                <option>Select Option</option>
+                <option>College Bus</option>
+                <option>Personal Vehicle</option>
+                <option>Public Transport</option>
+            </select></center>
+            <br><br>
+        </fieldset>
+        <center>
+            <h3>SUBMIT YOUR REGISTRATION FORM</h3>
+            <input type="submit" value="Submit Registration">
+            <input type="reset" value="Reset Form">
+            <br><br>
+            <input type="button" value="Print Form"
+            onclick="window.print()">
+            <br><br>
+            <p><b>Thank You for Choosing ABC College!</b></p>
+            <p>We wish you success in your academic journey.</p>
+        </center>
+    </form>
+    <hr>
+    <center>
+        <h3>Chitkara COLLEGE OF ENGINEERING AND TECHNOLOGY</h3>
+        <p>Email: admission@example.com</p>
+        <p>Website: www.Chitkaracollege.example</p>
+        <p>Copyright &copy; 2026 ABC College. All Rights Reserved.</p>
+    </center>
+</body>
+</html>
